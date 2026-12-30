@@ -502,6 +502,14 @@
       "recovery": [
         {
           "via": "wayback",
+          "url": "https://web.archive.org/web/20261210131625/https://ec.europa.eu/eurostat/web/education-and-training/database",
+          "authenticity": "timestamped",
+          "permission": "ok",
+          "captured": "2026-12-10",
+          "notes": "Recorded by scripts/capture_archives.py on 2026-12-30: the newest existing capture (Save Page Now returned 0)."
+        },
+        {
+          "via": "wayback",
           "url": "https://web.archive.org/web/20260929155346/https://ec.europa.eu/eurostat/web/education-and-training/database",
           "authenticity": "timestamped",
           "permission": "ok",
